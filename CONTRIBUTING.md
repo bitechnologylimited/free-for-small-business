@@ -11,19 +11,22 @@ A tool can be added if it:
 3. **Is established and working** — a live product with a public pricing page.
 4. **Does not require a credit card for the free plan** (or say so in the description if it does).
 
-Tools that are free to use but take a fee per sale or payment are welcome — mark them with **(transaction fees)**.
+Tools that are free to use but take a fee per sale or payment are welcome — mark them with 💳.
 
 ## How to add a tool
 
-1. Find the right section in [README.md](README.md). Keep entries in the order they appear, adding yours at the end of the section unless it's clearly a better fit elsewhere.
-2. Use this format, on one line:
+1. Find the right table in [README.md](README.md) and add a row at the end of it.
+2. Use this format:
 
    ```markdown
-   - [Tool name](https://example.com) — What the free plan gives you, in one short sentence.
+   | [Tool name](https://example.com) | Main feature · key limit · key limit |
    ```
 
-3. Describe the **free plan**, not the product's marketing. Good: *"Free plan with one booking type and a shareable booking page."* Not good: *"The world's best scheduling platform!"*
-4. Avoid exact numbers unless they're stable — limits change often.
+   Add ` 💳` after the link if the tool takes a fee on each sale or payment.
+
+3. Describe the **free plan**, not the product's marketing — short fragments separated by ` · `, no full stop.
+   Good: `1 event type · 1 calendar · booking page`. Not good: *"The world's best scheduling platform!"*
+4. Include the main limit (users, contacts, sends per month) when the pricing page states it.
 5. Open a pull request with a link to the tool's pricing page.
 
 ## Reporting a change
