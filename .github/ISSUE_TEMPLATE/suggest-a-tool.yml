@@ -1,0 +1,57 @@
+name: Suggest a tool
+description: Suggest a tool with a free plan for small businesses
+title: "Suggest: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Pricing page link
+      description: A page showing the free plan
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Website builders
+        - Website hosting
+        - Domains, DNS and SSL
+        - Business email
+        - Bookings and appointments
+        - Payments
+        - Invoicing and accounting
+        - Online shops
+        - CRM and sales
+        - Email marketing and newsletters
+        - Forms and surveys
+        - Local listings and reviews
+        - Social media
+        - Design and branding
+        - Photos and video
+        - Customer chat and support
+        - Calls and meetings
+        - Documents, files and productivity
+        - Team scheduling
+        - E-signatures
+        - Analytics and SEO
+        - Security and passwords
+        - AI assistants
+        - Automation
+        - Open source and self-hosted
+        - Other / new section
+    validations:
+      required: true
+  - type: textarea
+    id: free-plan
+    attributes:
+      label: What does the free plan include?
+    validations:
+      required: true
