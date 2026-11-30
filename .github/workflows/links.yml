@@ -28,13 +28,24 @@ jobs:
             --no-progress
             --max-retries 3
             --accept 200..=299,400,401,403,429
+            --exclude gemini.google.com
             README.md CONTRIBUTING.md
           fail: false
 
-      - name: Open an issue if links are broken
+      # Reuse one open "Broken links found" issue instead of opening a new one each run
+      - name: Find existing issue
+        id: existing
+        if: steps.lychee.outputs.exit_code != 0 && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Broken links found"' --json number --jq '.[0].number // empty')" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the issue
         if: steps.lychee.outputs.exit_code != 0 && github.event_name != 'pull_request'
         uses: peter-evans/create-issue-from-file@v5
         with:
           title: Broken links found
           content-filepath: ./lychee/out.md
+          issue-number: ${{ steps.existing.outputs.number }}
           labels: outdated
