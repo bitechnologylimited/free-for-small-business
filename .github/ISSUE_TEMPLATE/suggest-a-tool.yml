@@ -23,29 +23,31 @@ body:
       options:
         - Website builders
         - Website hosting
-        - Domains, DNS and SSL
-        - Business email
+        - Domains and email
+        - Website extras
+        - Local listings and reviews
         - Bookings and appointments
         - Payments
-        - Invoicing and accounting
         - Online shops
+        - Invoicing and accounting
         - CRM and sales
-        - Email marketing and newsletters
-        - Forms and surveys
-        - Local listings and reviews
+        - Email marketing
         - Social media
-        - Design and branding
-        - Photos and video
-        - Customer chat and support
-        - Calls and meetings
-        - Documents, files and productivity
-        - Team scheduling
-        - E-signatures
+        - Live chat and support
+        - Forms and surveys
+        - QR codes and links
         - Analytics and SEO
-        - Security and passwords
+        - Design
+        - Photos and video
+        - Meetings
+        - Documents and storage
+        - Tasks and projects
+        - Staff and hiring
+        - E-signatures
+        - Security
         - AI assistants
         - Automation
-        - Open source and self-hosted
+        - Self-hosted
         - Other / new section
     validations:
       required: true
