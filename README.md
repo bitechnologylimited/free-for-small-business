@@ -1,297 +1,394 @@
-<h1 align="center">free-for-small-business</h1>
+<div align="center">
 
-<p align="center">
-  <b>Software and services with genuinely free plans for running a small business.</b><br>
-  <sub>Websites, bookings, payments, invoicing, marketing, reviews and more — for business owners, and for the freelancers and agencies who build for them.</sub>
-</p>
+# Free for Small Business
 
-<p align="center">
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-12A1D8?style=flat-square" alt="PRs welcome"></a>
-  <img src="https://img.shields.io/badge/last_reviewed-November_2026-1E2A44?style=flat-square" alt="Last reviewed November 2026">
-  <a href="https://github.com/bitechnologylimited/free-for-small-business/actions/workflows/links.yml"><img src="https://img.shields.io/github/actions/workflow/status/bitechnologylimited/free-for-small-business/links.yml?style=flat-square&label=links" alt="Link check"></a>
-</p>
+**Software and services with genuinely free plans for running a small business.**
 
----
+Websites, bookings, payments, invoicing, marketing, reviews and more —<br>
+for business owners, and for the freelancers and agencies who build for them.
 
-Every tool here has a **free plan you can actually run a business on** — not a 14-day trial. Some charge only when you get paid (card fees); those are marked **(transaction fees)**. Free plans change, so always check the provider's pricing page before you commit.
+<br>
 
-Spotted something out of date, or know a tool that belongs here? [Contributions are very welcome](CONTRIBUTING.md).
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-12A1D8?style=flat-square)](CONTRIBUTING.md)
+![Last reviewed](https://img.shields.io/badge/last_reviewed-November_2026-1E2A44?style=flat-square)
+[![Link check](https://img.shields.io/github/actions/workflow/status/bitechnologylimited/free-for-small-business/links.yml?style=flat-square&label=links)](https://github.com/bitechnologylimited/free-for-small-business/actions/workflows/links.yml)
+[![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-lightgrey?style=flat-square)](LICENSE)
+
+</div>
+
+<br>
+
+> [!NOTE]
+> Every tool here has a **free plan with no time limit** — not a free trial.
+> 💳 means the tool is free to use but takes a **fee per sale or payment**.
+> Free plans change often, so always check the provider's pricing page before you commit.
+
+<br>
+
+## ⚡ A complete free stack
+
+New business, zero budget? One free tool for each job:
+
+| Need | Free option |
+| :--- | :--- |
+| Website | [Google Sites](https://sites.google.com) or [WordPress.com](https://wordpress.com) |
+| Email on your own domain | [Zoho Mail](https://www.zoho.com/mail/) |
+| Online bookings | [Cal.com](https://cal.com) or [Calendly](https://calendly.com) |
+| Taking payments | [Stripe](https://stripe.com) or [Square](https://squareup.com) 💳 |
+| Invoices | [Zoho Invoice](https://www.zoho.com/invoice/) |
+| Found on Google Maps | [Google Business Profile](https://www.google.com/business/) |
+| Customer list | [HubSpot CRM](https://www.hubspot.com/products/crm) |
+| Social posts and flyers | [Canva](https://www.canva.com) |
+| Newsletter | [Kit](https://kit.com) |
+| Website visitors | [Google Search Console](https://search.google.com/search-console) + [Microsoft Clarity](https://clarity.microsoft.com) |
+
+<br>
 
 ## Contents
 
+<table>
+<tr>
+<td valign="top" width="33%">
+
+**Get online**
 - [Website builders](#website-builders)
 - [Website hosting](#website-hosting)
 - [Domains, DNS and SSL](#domains-dns-and-ssl)
 - [Business email](#business-email)
+- [Local listings and reviews](#local-listings-and-reviews)
+
+**Sell and get paid**
 - [Bookings and appointments](#bookings-and-appointments)
 - [Payments](#payments)
-- [Invoicing and accounting](#invoicing-and-accounting)
 - [Online shops](#online-shops)
+- [Invoicing and accounting](#invoicing-and-accounting)
+
+</td>
+<td valign="top" width="33%">
+
+**Find and keep customers**
 - [CRM and sales](#crm-and-sales)
-- [Email marketing and newsletters](#email-marketing-and-newsletters)
-- [Forms and surveys](#forms-and-surveys)
-- [Local listings and reviews](#local-listings-and-reviews)
+- [Email marketing](#email-marketing)
 - [Social media](#social-media)
+- [Customer chat and support](#customer-chat-and-support)
+- [Forms and surveys](#forms-and-surveys)
+- [Analytics and SEO](#analytics-and-seo)
+
+**Create**
 - [Design and branding](#design-and-branding)
 - [Photos and video](#photos-and-video)
-- [Customer chat and support](#customer-chat-and-support)
+
+</td>
+<td valign="top" width="33%">
+
+**Run the business**
 - [Calls and meetings](#calls-and-meetings)
-- [Documents, files and productivity](#documents-files-and-productivity)
-- [Team scheduling](#team-scheduling)
+- [Documents and files](#documents-and-files)
+- [Tasks and projects](#tasks-and-projects)
+- [Team scheduling and chat](#team-scheduling-and-chat)
 - [E-signatures](#e-signatures)
-- [Analytics and SEO](#analytics-and-seo)
 - [Security and passwords](#security-and-passwords)
 - [AI assistants](#ai-assistants)
 - [Automation](#automation)
+
+**For developers and agencies**
 - [Open source and self-hosted](#open-source-and-self-hosted)
+
+</td>
+</tr>
+</table>
+
+<br>
 
 ---
 
-## Website builders
+## Get online
 
-- [Google Sites](https://sites.google.com) — Free simple websites with any Google account; connect your own domain.
-- [Carrd](https://carrd.co) — Free plan for simple one-page sites on a carrd.co address.
-- [WordPress.com](https://wordpress.com) — Free plan for sites and blogs on a wordpress.com address.
-- [Wix](https://www.wix.com) — Free plan with Wix branding on a wixsite.com address.
-- [Square Online](https://squareup.com/us/en/online-store) — Free website and online store plan. (transaction fees)
+### Website builders
 
-**[⬆ back to top](#contents)**
+| Tool | What's free |
+| :--- | :--- |
+| [Google Sites](https://sites.google.com) | Simple websites with any Google account; connect your own domain. |
+| [WordPress.com](https://wordpress.com) | Sites and blogs on a wordpress.com address, with no expiry. |
+| [Wix](https://www.wix.com) | Websites with Wix branding on a wixsite.com address. |
+| [Carrd](https://carrd.co) | Simple one-page sites on a carrd.co address. |
+| [Square Online](https://squareup.com/us/en/online-store) 💳 | Website and online store with pickup, delivery and shipping. |
 
-## Website hosting
+### Website hosting
+
+| Tool | What's free |
+| :--- | :--- |
+| [Cloudflare Pages](https://pages.cloudflare.com) | Static site hosting with custom domains and SSL. |
+| [Netlify](https://www.netlify.com) | Hosting with a usage credit limit, custom domains, SSL and a global CDN. |
+| [GitHub Pages](https://pages.github.com) | Static hosting straight from a GitHub repository. |
+| [Vercel](https://vercel.com) | Hobby plan with usage caps; intended for personal projects, so check the terms before commercial use. |
 
-- [Cloudflare Pages](https://pages.cloudflare.com) — Free static site hosting with unlimited bandwidth, custom domains and SSL.
-- [Netlify](https://www.netlify.com) — Free plan for static sites and forms, with custom domains and SSL.
-- [GitHub Pages](https://pages.github.com) — Free static hosting straight from a GitHub repository.
-- [Vercel](https://vercel.com) — Free Hobby plan; note it is for personal, non-commercial use only.
+### Domains, DNS and SSL
+
+| Tool | What's free |
+| :--- | :--- |
+| [Cloudflare](https://www.cloudflare.com) | DNS, CDN, SSL and basic DDoS protection for your domain. |
+| [Let's Encrypt](https://letsencrypt.org) | SSL certificates, supported by most hosts. |
+
+### Business email
+
+| Tool | What's free |
+| :--- | :--- |
+| [Zoho Mail](https://www.zoho.com/mail/) | Up to 5 users on one domain, 5 GB each; web and mobile apps only (no IMAP/POP). Selected regions. |
+| [Cloudflare Email Routing](https://www.cloudflare.com/developer-platform/products/email-routing/) | Forward you@yourbusiness.com to an inbox you already have. |
+| [ImprovMX](https://improvmx.com) | Email forwarding for one domain, with 25 aliases. |
+
+### Local listings and reviews
+
+| Tool | What's free |
+| :--- | :--- |
+| [Google Business Profile](https://www.google.com/business/) | Your listing on Google Search and Maps, with reviews, photos and posts. |
+| [Apple Business Connect](https://businessconnect.apple.com) | Your listing on Apple Maps. |
+| [Bing Places for Business](https://www.bingplaces.com) | Your listing on Bing and Bing Maps. |
+| [Trustpilot](https://business.trustpilot.com) | Business account with 50 review invitations a month. |
+| [Yelp for Business](https://business.yelp.com) | Manage your Yelp page and reply to reviews. |
+
+<p align="right"><a href="#contents">↑ Back to contents</a></p>
+
+---
+
+## Sell and get paid
+
+### Bookings and appointments
+
+| Tool | What's free |
+| :--- | :--- |
+| [Cal.com](https://cal.com) | Free forever for one person: unlimited booking links and meetings. Open source. |
+| [Calendly](https://calendly.com) | One event type, one calendar connection and a booking page. |
+| [Google Calendar appointment schedules](https://workspace.google.com/resources/appointment-scheduling/) | One booking page with a personal Google account; payments need a paid Workspace plan. |
+| [Square Appointments](https://squareup.com/us/en/appointments) 💳 | For solo professionals: online booking site, reminders and card payments. |
+| [SimplyBook.me](https://simplybook.me) | Booking website with 50 bookings a month and one provider. |
+
+### Payments
+
+| Tool | What's free |
+| :--- | :--- |
+| [Stripe](https://stripe.com) 💳 | No monthly fee: payment links, checkout and invoices. |
+| [Square](https://squareup.com) 💳 | Point-of-sale app with no monthly fee; card readers sold separately. |
+| [PayPal Business](https://www.paypal.com/business) 💳 | Business account, invoices and checkout buttons. |
+| [SumUp](https://www.sumup.com) 💳 | Invoices, quotes and payment links with no monthly fee. |
+
+### Online shops
+
+| Tool | What's free |
+| :--- | :--- |
+| [Square Online](https://squareup.com/us/en/online-store) 💳 | Online store with pickup, delivery and shipping. |
+| [Big Cartel](https://www.bigcartel.com) | Limited plan for makers and artists selling a small range of products. |
+| [WooCommerce](https://woocommerce.com) | Open-source shop plugin for WordPress (you provide the hosting). |
+| [Payhip](https://payhip.com) 💳 | Unlimited digital products, courses and memberships; 5% fee per sale. |
+| [Gumroad](https://gumroad.com) 💳 | No monthly fee; takes a fee on each sale. |
+
+### Invoicing and accounting
+
+| Tool | What's free |
+| :--- | :--- |
+| [Zoho Invoice](https://www.zoho.com/invoice/) | Invoices, quotes and expenses for a small team, with a yearly invoice cap. |
+| [Invoice Ninja](https://invoiceninja.com) | Unlimited invoices for up to 5 clients. Open source and self-hostable. |
+| [Wave](https://www.waveapps.com) | Unlimited invoices, estimates and bookkeeping (US and Canada). |
+| [Manager.io](https://www.manager.io) | Full desktop accounting with no time or usage limits. |
+| [GnuCash](https://www.gnucash.org) | Open-source desktop accounting. |
+
+<p align="right"><a href="#contents">↑ Back to contents</a></p>
 
-**[⬆ back to top](#contents)**
+---
+
+## Find and keep customers
+
+### CRM and sales
+
+| Tool | What's free |
+| :--- | :--- |
+| [HubSpot CRM](https://www.hubspot.com/products/crm) | Contacts, deals, tasks and email tracking, with no expiry. |
+| [Zoho CRM](https://www.zoho.com/crm/) | Free forever for up to 3 users. |
+| [Bitrix24](https://www.bitrix24.com) | 1–2 users with basic CRM, tasks, calendars and chat. |
+| [Twenty](https://twenty.com) | Open-source CRM you can self-host. |
+
+### Email marketing
+
+| Tool | What's free |
+| :--- | :--- |
+| [Kit](https://kit.com) | Up to 10,000 subscribers with unlimited forms and broadcasts (no automations). |
+| [Brevo](https://www.brevo.com) | Email campaigns with a daily sending limit. |
+| [Mailchimp](https://mailchimp.com) | Up to 250 contacts. |
+| [MailerLite](https://www.mailerlite.com) | Up to 250 subscribers, with a landing page and forms. |
+| [Buttondown](https://buttondown.com) | Your first 100 subscribers. |
+| [Substack](https://substack.com) | Free newsletters; takes a share only of paid subscriptions. |
+
+### Social media
+
+| Tool | What's free |
+| :--- | :--- |
+| [Meta Business Suite](https://business.facebook.com) | Schedule posts and manage messages for Facebook and Instagram. |
+| [Buffer](https://buffer.com) | 3 channels with up to 10 scheduled posts each. |
+| [WhatsApp Business](https://business.whatsapp.com) | Business profile, catalogue and quick replies. |
+| [Linktree](https://linktr.ee) | Link-in-bio page with unlimited links. |
+
+### Customer chat and support
+
+| Tool | What's free |
+| :--- | :--- |
+| [tawk.to](https://www.tawk.to) | Live chat for your website, with tawk.to branding. |
+| [Crisp](https://crisp.chat) | Website live chat and a shared inbox for 2 agents. |
+| [Chatwoot](https://www.chatwoot.com) | Open-source support inbox you can self-host. |
+
+### Forms and surveys
+
+| Tool | What's free |
+| :--- | :--- |
+| [Tally](https://tally.so) | Unlimited forms and submissions, subject to fair use. |
+| [Google Forms](https://www.google.com/forms/about/) | Forms and surveys with responses in Google Sheets. |
+| [Microsoft Forms](https://forms.office.com) | Forms and quizzes with a Microsoft account. |
+| [Jotform](https://www.jotform.com) | 5 forms and 100 submissions a month. |
+| [Formspree](https://formspree.io) | 50 website form submissions a month, sent to your inbox. |
+| [Web3Forms](https://web3forms.com) | Form backend for static websites. |
+
+### Analytics and SEO
+
+| Tool | What's free |
+| :--- | :--- |
+| [Google Search Console](https://search.google.com/search-console) | See how your site appears in Google Search. |
+| [Google Analytics](https://marketingplatform.google.com/about/analytics/) | Website analytics. |
+| [Microsoft Clarity](https://clarity.microsoft.com) | Heatmaps and session recordings. |
+| [Bing Webmaster Tools](https://www.bing.com/webmasters) | See how your site appears in Bing. |
+| [PageSpeed Insights](https://pagespeed.web.dev) | Speed and Core Web Vitals report for any page. |
+| [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) | Privacy-friendly website analytics. |
+
+<p align="right"><a href="#contents">↑ Back to contents</a></p>
+
+---
 
-## Domains, DNS and SSL
+## Create
 
-- [Cloudflare](https://www.cloudflare.com) — Free DNS, CDN, SSL and basic DDoS protection for your domain.
-- [Let's Encrypt](https://letsencrypt.org) — Free SSL certificates, supported by most hosts.
+### Design and branding
 
-**[⬆ back to top](#contents)**
+| Tool | What's free |
+| :--- | :--- |
+| [Canva](https://www.canva.com) | Templates for posts, flyers, menus and logos. |
+| [Figma](https://www.figma.com) | Starter plan for design and prototyping. |
+| [Photopea](https://www.photopea.com) | Browser photo editor that opens PSD files. |
+| [GIMP](https://www.gimp.org) | Open-source image editor. |
+| [Inkscape](https://inkscape.org) | Open-source vector graphics editor. |
+| [Google Fonts](https://fonts.google.com) | Fonts for websites and print. |
+| [Coolors](https://coolors.co) | Colour palette generator. |
 
-## Business email
+### Photos and video
 
-- [Zoho Mail](https://www.zoho.com/mail/) — Forever Free plan for a small team on your own domain (web and mobile access).
-- [Cloudflare Email Routing](https://www.cloudflare.com/developer-platform/products/email-routing/) — Free forwarding from you@yourbusiness.com to an inbox you already have.
-- [ImprovMX](https://improvmx.com) — Free email forwarding for a custom domain.
+| Tool | What's free |
+| :--- | :--- |
+| [Unsplash](https://unsplash.com) | High-quality stock photos. |
+| [Pexels](https://www.pexels.com) | Stock photos and videos. |
+| [CapCut](https://www.capcut.com) | Video editor for short-form social video. |
+| [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Professional video editor. |
 
-**[⬆ back to top](#contents)**
+<p align="right"><a href="#contents">↑ Back to contents</a></p>
 
-## Bookings and appointments
+---
 
-- [Cal.com](https://cal.com) — Open-source scheduling; free for individuals.
-- [Calendly](https://calendly.com) — Free plan with one booking type and a shareable booking page.
-- [Google Calendar appointment schedules](https://workspace.google.com/resources/appointment-scheduling/) — Basic booking pages free with a personal Google account.
-- [Square Appointments](https://squareup.com/us/en/appointments) — Free plan for individuals: online booking, reminders and payments. (transaction fees)
-- [SimplyBook.me](https://simplybook.me) — Free plan with a booking website and a limited number of bookings per month.
+## Run the business
 
-**[⬆ back to top](#contents)**
+### Calls and meetings
 
-## Payments
+| Tool | What's free |
+| :--- | :--- |
+| [Google Meet](https://meet.google.com) | Video meetings with a Google account (time limit on group calls). |
+| [Zoom](https://zoom.us) | Meetings up to 40 minutes. |
+| [Microsoft Teams (free)](https://www.microsoft.com/microsoft-teams/free) | Video meetings and chat. |
+| [Jitsi Meet](https://meet.jit.si) | Open-source video meetings with no account needed. |
 
-- [Stripe](https://stripe.com) — No monthly fee; payment links, checkout and invoices. (transaction fees)
-- [Square](https://squareup.com) — Free point-of-sale app, card readers sold separately. (transaction fees)
-- [PayPal Business](https://www.paypal.com/business) — Free business account, invoices and checkout buttons. (transaction fees)
-- [SumUp](https://www.sumup.com) — Free payment links and invoices, card readers sold separately. (transaction fees)
+### Documents and files
 
-**[⬆ back to top](#contents)**
+| Tool | What's free |
+| :--- | :--- |
+| [Google Drive](https://drive.google.com) | Storage shared across Gmail, Drive and Photos, plus Docs and Sheets. |
+| [Microsoft 365 for the web](https://www.microsoft.com/microsoft-365/free-office-online-for-the-web) | Word, Excel and PowerPoint in the browser. |
+| [LibreOffice](https://www.libreoffice.org) | Open-source office suite. |
+| [Notion](https://www.notion.com) | Notes, docs and wikis for individuals, with limited uploads and history. |
+| [Dropbox Basic](https://www.dropbox.com/basic) | 2 GB of cloud storage. |
 
-## Invoicing and accounting
+### Tasks and projects
 
-- [Zoho Invoice](https://www.zoho.com/invoice/) — Free invoicing, quotes, expenses and time tracking.
-- [Invoice Ninja](https://invoiceninja.com) — Open-source invoicing with a free hosted plan.
-- [Wave](https://www.waveapps.com) — Free accounting and invoicing plan (best supported in the US and Canada).
-- [GnuCash](https://www.gnucash.org) — Free, open-source desktop accounting.
-- [Manager.io](https://www.manager.io) — Free desktop edition of a full accounting package.
+| Tool | What's free |
+| :--- | :--- |
+| [Trello](https://trello.com) | Up to 10 boards and 10 collaborators per workspace. |
+| [Asana](https://asana.com) | One or two people with unlimited tasks and projects. |
 
-**[⬆ back to top](#contents)**
+### Team scheduling and chat
 
-## Online shops
+| Tool | What's free |
+| :--- | :--- |
+| [Connecteam](https://connecteam.com) | Up to 10 users: shift scheduling, time clock and team chat. |
+| [Slack](https://slack.com) | Team chat with 90 days of message history. |
 
-- [Big Cartel](https://www.bigcartel.com) — Free plan for a small number of products, made for makers and artists.
-- [Square Online](https://squareup.com/us/en/online-store) — Free online store with pickup, delivery and shipping. (transaction fees)
-- [WooCommerce](https://woocommerce.com) — Free, open-source shop plugin for WordPress (you provide the hosting).
-- [Payhip](https://payhip.com) — Free plan for selling digital products, courses and memberships. (transaction fees)
-- [Gumroad](https://gumroad.com) — Free to start selling digital products. (transaction fees)
+### E-signatures
 
-**[⬆ back to top](#contents)**
+| Tool | What's free |
+| :--- | :--- |
+| [Documenso](https://documenso.com) | Open source, with a hosted plan of 5 documents a month. |
+| [DocuSeal](https://www.docuseal.com) | Open source: self-host for free, or a cloud plan with a monthly email limit. |
 
-## CRM and sales
+### Security and passwords
 
-- [HubSpot CRM](https://www.hubspot.com/products/crm) — Free CRM for contacts, deals, tasks and email tracking.
-- [Zoho CRM](https://www.zoho.com/crm/) — Free edition for a small team.
-- [Bitrix24](https://www.bitrix24.com) — Free plan with CRM, tasks and team chat.
-- [Twenty](https://twenty.com) — Open-source CRM you can self-host for free.
+| Tool | What's free |
+| :--- | :--- |
+| [Bitwarden](https://bitwarden.com) | Password manager with unlimited passwords and devices. |
+| [Have I Been Pwned](https://haveibeenpwned.com) | Check whether your business email appears in a data breach. |
 
-**[⬆ back to top](#contents)**
+### AI assistants
 
-## Email marketing and newsletters
+| Tool | What's free |
+| :--- | :--- |
+| [ChatGPT](https://chatgpt.com) | Writing, research and planning. |
+| [Claude](https://claude.ai) | Writing, analysis and documents. |
+| [Gemini](https://gemini.google.com) | AI assistant from Google. |
+| [Microsoft Copilot](https://copilot.microsoft.com) | AI assistant from Microsoft. |
 
-- [Brevo](https://www.brevo.com) — Free plan with a daily email sending allowance and unlimited contacts.
-- [Mailchimp](https://mailchimp.com) — Free plan for a small mailing list.
-- [MailerLite](https://www.mailerlite.com) — Free plan for a small list, with landing pages and forms.
-- [Kit](https://kit.com) — Free newsletter plan for creators and small businesses.
-- [Buttondown](https://buttondown.com) — Free plan for a small newsletter.
-- [Substack](https://substack.com) — Free newsletters; takes a share only of paid subscriptions.
+### Automation
 
-**[⬆ back to top](#contents)**
+| Tool | What's free |
+| :--- | :--- |
+| [Zapier](https://zapier.com) | 100 tasks a month for simple two-step automations. |
+| [Make](https://www.make.com) | 1,000 credits a month. |
+| [n8n](https://n8n.io) | Fair-code workflow automation, free to self-host. |
 
-## Forms and surveys
+<p align="right"><a href="#contents">↑ Back to contents</a></p>
 
-- [Google Forms](https://www.google.com/forms/about/) — Free forms and surveys with responses in Google Sheets.
-- [Microsoft Forms](https://forms.office.com) — Free forms and quizzes with a Microsoft account.
-- [Tally](https://tally.so) — Free plan with unlimited forms and submissions.
-- [Jotform](https://www.jotform.com) — Free plan with a limited number of forms and submissions.
-- [Formspree](https://formspree.io) — Free plan to send website form submissions to your inbox.
-- [Web3Forms](https://web3forms.com) — Free form backend for static websites.
+---
 
-**[⬆ back to top](#contents)**
+## For developers and agencies
 
-## Local listings and reviews
-
-- [Google Business Profile](https://www.google.com/business/) — Free listing on Google Search and Maps, with reviews, photos and posts.
-- [Apple Business Connect](https://businessconnect.apple.com) — Free listing on Apple Maps.
-- [Bing Places for Business](https://www.bingplaces.com) — Free listing on Bing and Bing Maps.
-- [Trustpilot](https://business.trustpilot.com) — Free business account to invite and reply to reviews.
-- [Yelp for Business](https://business.yelp.com) — Free business page to manage your listing and reply to reviews.
-
-**[⬆ back to top](#contents)**
-
-## Social media
-
-- [Meta Business Suite](https://business.facebook.com) — Free scheduling and inbox for Facebook and Instagram.
-- [Buffer](https://buffer.com) — Free plan to schedule posts on a few channels.
-- [WhatsApp Business](https://business.whatsapp.com) — Free app with a business profile, catalogue and quick replies.
-- [Linktree](https://linktr.ee) — Free link-in-bio page.
-
-**[⬆ back to top](#contents)**
-
-## Design and branding
-
-- [Canva](https://www.canva.com) — Free plan with templates for posts, flyers, menus and logos.
-- [Figma](https://www.figma.com) — Free Starter plan for design and prototyping.
-- [Photopea](https://www.photopea.com) — Free browser-based photo editor that opens PSD files.
-- [GIMP](https://www.gimp.org) — Free, open-source image editor.
-- [Inkscape](https://inkscape.org) — Free, open-source vector graphics editor.
-- [Google Fonts](https://fonts.google.com) — Free fonts for websites and print.
-- [Coolors](https://coolors.co) — Free colour palette generator.
-
-**[⬆ back to top](#contents)**
-
-## Photos and video
-
-- [Unsplash](https://unsplash.com) — Free high-quality stock photos.
-- [Pexels](https://www.pexels.com) — Free stock photos and videos.
-- [CapCut](https://www.capcut.com) — Free video editor for short-form social video.
-- [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) — Free professional video editor.
-
-**[⬆ back to top](#contents)**
-
-## Customer chat and support
-
-- [tawk.to](https://www.tawk.to) — Free live chat for your website.
-- [Crisp](https://crisp.chat) — Free plan with website live chat and a shared inbox.
-- [Chatwoot](https://www.chatwoot.com) — Open-source customer support inbox you can self-host.
-
-**[⬆ back to top](#contents)**
-
-## Calls and meetings
-
-- [Google Meet](https://meet.google.com) — Free video meetings with a Google account (time limit on group calls).
-- [Zoom](https://zoom.us) — Free plan with time-limited meetings.
-- [Microsoft Teams (free)](https://www.microsoft.com/microsoft-teams/free) — Free video meetings and chat.
-- [Jitsi Meet](https://meet.jit.si) — Free, open-source video meetings with no account needed.
-
-**[⬆ back to top](#contents)**
-
-## Documents, files and productivity
-
-- [Google Drive](https://drive.google.com) — Free storage shared across Gmail, Drive and Photos, plus Docs and Sheets.
-- [Microsoft 365 for the web](https://www.microsoft.com/microsoft-365/free-office-online-for-the-web) — Free Word, Excel and PowerPoint in the browser.
-- [LibreOffice](https://www.libreoffice.org) — Free, open-source office suite.
-- [Notion](https://www.notion.com) — Free plan for notes, wikis and simple databases.
-- [Trello](https://trello.com) — Free plan for boards and task tracking.
-- [Asana](https://asana.com) — Free plan for small teams.
-- [Dropbox Basic](https://www.dropbox.com/basic) — Free cloud storage plan.
-
-**[⬆ back to top](#contents)**
-
-## Team scheduling
-
-- [Connecteam](https://connecteam.com) — Free plan for small teams: shift scheduling, time clock and team chat.
-- [Slack](https://slack.com) — Free plan for team chat with limited message history.
-
-**[⬆ back to top](#contents)**
-
-## E-signatures
-
-- [Documenso](https://documenso.com) — Open-source document signing with a free plan.
-- [DocuSeal](https://www.docuseal.com) — Open-source document signing you can self-host for free.
-
-**[⬆ back to top](#contents)**
-
-## Analytics and SEO
-
-- [Google Search Console](https://search.google.com/search-console) — Free: see how your site appears in Google Search.
-- [Google Analytics](https://marketingplatform.google.com/about/analytics/) — Free website analytics.
-- [Microsoft Clarity](https://clarity.microsoft.com) — Free heatmaps and session recordings.
-- [Bing Webmaster Tools](https://www.bing.com/webmasters) — Free: see how your site appears in Bing.
-- [PageSpeed Insights](https://pagespeed.web.dev) — Free speed and Core Web Vitals report for any page.
-- [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) — Free, privacy-friendly website analytics.
-
-**[⬆ back to top](#contents)**
-
-## Security and passwords
-
-- [Bitwarden](https://bitwarden.com) — Free password manager for individuals.
-- [Have I Been Pwned](https://haveibeenpwned.com) — Free check for whether your business email appears in a data breach.
-
-**[⬆ back to top](#contents)**
-
-## AI assistants
-
-- [ChatGPT](https://chatgpt.com) — Free plan for writing, research and planning.
-- [Claude](https://claude.ai) — Free plan for writing, analysis and documents.
-- [Gemini](https://gemini.google.com) — Free AI assistant from Google.
-- [Microsoft Copilot](https://copilot.microsoft.com) — Free AI assistant from Microsoft.
-
-**[⬆ back to top](#contents)**
-
-## Automation
-
-- [Zapier](https://zapier.com) — Free plan for simple two-step automations.
-- [Make](https://www.make.com) — Free plan with a monthly allowance of operations.
-- [n8n](https://n8n.io) — Fair-code workflow automation; free to self-host.
-
-**[⬆ back to top](#contents)**
-
-## Open source and self-hosted
+### Open source and self-hosted
 
 For freelancers and agencies who host tools for their clients. The software is free; you pay only for the server.
 
-- [WordPress](https://wordpress.org) — Website and blog platform.
-- [WooCommerce](https://woocommerce.com) — Online shop for WordPress.
-- [Cal.com](https://github.com/calcom/cal.com) — Bookings and scheduling.
-- [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — Invoicing, quotes and payments.
-- [Akaunting](https://akaunting.com) — Accounting.
-- [Twenty](https://github.com/twentyhq/twenty) — CRM.
-- [Listmonk](https://listmonk.app) — Newsletters and mailing lists.
-- [Chatwoot](https://github.com/chatwoot/chatwoot) — Customer support inbox.
-- [Documenso](https://github.com/documenso/documenso) — Document signing.
-- [Umami](https://umami.is) — Privacy-friendly website analytics.
-- [Odoo Community](https://www.odoo.com) — Business suite: CRM, sales, inventory and more.
+| Tool | Replaces |
+| :--- | :--- |
+| [WordPress](https://wordpress.org) | Website builders |
+| [WooCommerce](https://woocommerce.com) | Hosted online shops |
+| [Cal.com](https://github.com/calcom/cal.com) | Calendly and booking tools |
+| [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) | Invoicing software |
+| [Akaunting](https://akaunting.com) | Accounting software |
+| [Twenty](https://github.com/twentyhq/twenty) | Hosted CRMs |
+| [Listmonk](https://listmonk.app) | Newsletter platforms |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) | Support inboxes and live chat |
+| [Documenso](https://github.com/documenso/documenso) | DocuSign and e-signature tools |
+| [Umami](https://umami.is) | Google Analytics |
+| [Odoo Community](https://www.odoo.com) | All-in-one business suites |
 
-**[⬆ back to top](#contents)**
+<p align="right"><a href="#contents">↑ Back to contents</a></p>
 
 ---
 
 ## Contributing
 
-Know a free tool that belongs here, or found a plan that has changed? Read the [contributing guide](CONTRIBUTING.md) and open a pull request or an issue.
+Know a free tool that belongs here, or spotted a plan that has changed?
+
+- **Add a tool:** read the [contributing guide](CONTRIBUTING.md) and open a pull request.
+- **Report a change:** [open an issue](https://github.com/bitechnologylimited/free-for-small-business/issues/new/choose).
 
 ## Disclaimer
 
@@ -299,4 +396,9 @@ This list is for information only. Plans, limits and prices change, and some ser
 
 <br>
 
-<p align="center"><sub>Maintained by <a href="https://bitechnology.co.uk">BI Technology</a> · If this list helped you, a ⭐ helps others find it.</sub></p>
+<div align="center">
+
+Maintained by [BI Technology](https://bitechnology.co.uk)<br>
+<sub>If this list helped you, a ⭐ helps others find it.</sub>
+
+</div>
