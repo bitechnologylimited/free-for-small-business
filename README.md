@@ -8,7 +8,7 @@ Websites, bookings, payments, invoicing, marketing and more —<br>for business 
 
 <br>
 
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-12A1D8?style=flat)](CONTRIBUTING.md) ![Last reviewed](https://img.shields.io/badge/last_reviewed-November_2026-1E2A44?style=flat) [![Link check](https://img.shields.io/github/actions/workflow/status/bitechnologylimited/free-for-small-business/links.yml?style=flat&label=links)](https://github.com/bitechnologylimited/free-for-small-business/actions/workflows/links.yml)
+<a href="CONTRIBUTING.md"><img src=".github/assets/badges/prs-welcome.svg" alt="PRs welcome"></a>&nbsp;<img src=".github/assets/badges/last-reviewed.svg" alt="Reviewed November 2026">&nbsp;<a href="https://github.com/bitechnologylimited/free-for-small-business/actions/workflows/links.yml"><img src=".github/assets/badges/links-checked.svg" alt="Links checked"></a>&nbsp;<a href="LICENSE"><img src=".github/assets/badges/license.svg" alt="License CC0 1.0"></a>
 
 </div>
 
@@ -191,7 +191,7 @@ New business, zero budget — one free tool for each job.
 
 </details>
 
-<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
+<div align="right"><a href="#contents"><img src=".github/assets/badges/back-to-top.svg" alt="Back to top"></a></div>
 
 ---
 
@@ -247,7 +247,7 @@ New business, zero budget — one free tool for each job.
 | [Trustpilot](https://business.trustpilot.com) | 50 review invitations/month · 1 user |
 | [Yelp for Business](https://business.yelp.com) | Manage your page · reply to reviews |
 
-<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
+<div align="right"><a href="#contents"><img src=".github/assets/badges/back-to-top.svg" alt="Back to top"></a></div>
 
 ---
 
@@ -294,7 +294,7 @@ New business, zero budget — one free tool for each job.
 | [Manager.io](https://www.manager.io) | Full desktop accounting · no time or usage limits |
 | [GnuCash](https://www.gnucash.org) | Open-source desktop accounting |
 
-<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
+<div align="right"><a href="#contents"><img src=".github/assets/badges/back-to-top.svg" alt="Back to top"></a></div>
 
 ---
 
@@ -374,7 +374,7 @@ New business, zero budget — one free tool for each job.
 | [PageSpeed Insights](https://pagespeed.web.dev) | Speed and Core Web Vitals for any page |
 | [Google Trends](https://trends.google.com) | What people are searching for, by area |
 
-<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
+<div align="right"><a href="#contents"><img src=".github/assets/badges/back-to-top.svg" alt="Back to top"></a></div>
 
 ---
 
@@ -404,7 +404,7 @@ New business, zero budget — one free tool for each job.
 | [Clipchamp](https://clipchamp.com) | Browser video editor from Microsoft |
 | [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Professional video editor |
 
-<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
+<div align="right"><a href="#contents"><img src=".github/assets/badges/back-to-top.svg" alt="Back to top"></a></div>
 
 ---
 
@@ -483,7 +483,7 @@ New business, zero budget — one free tool for each job.
 | [Make](https://www.make.com) | 1,000 credits/month |
 | [n8n](https://n8n.io) | Fair-code automation · free to self-host |
 
-<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
+<div align="right"><a href="#contents"><img src=".github/assets/badges/back-to-top.svg" alt="Back to top"></a></div>
 
 ---
 
@@ -508,9 +508,18 @@ Open-source tools you can host for clients. The software is free — you only pa
 | [Klaro](https://github.com/klaro-org/klaro-js) | Cookie consent services |
 | [Odoo Community](https://www.odoo.com) | All-in-one business suites |
 
-<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
+<div align="right"><a href="#contents"><img src=".github/assets/badges/back-to-top.svg" alt="Back to top"></a></div>
 
 ---
+
+## Sponsor this list
+
+Free for Small Business is free, independent and checked by hand. If it saves your business time or money, you can help keep it up to date.
+
+<a href="https://bitechnology.co.uk"><img src=".github/assets/badges/sponsor.svg" alt="Sponsor this list"></a>
+
+> [!IMPORTANT]
+> Sponsorship never affects which tools are listed or how they are described. There are no paid placements.
 
 ## Contributing
 

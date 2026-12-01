@@ -37,6 +37,7 @@ If a free plan has been removed or changed, open an issue using the **Free plan 
 
 - Paid tools with only a free trial
 - Affiliate or referral links
+- Paid or sponsored placements — sponsoring the list never buys a listing
 - Tools you have a financial interest in, unless you say so in the pull request
 - Duplicate entries
 
