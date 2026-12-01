@@ -2,9 +2,9 @@
 
 # Free for Small Business
 
-**Tools with genuinely free plans for running a small business.**
+**A curated list of free tools and software for small businesses — free plans only, no free trials.**
 
-Websites, bookings, payments, invoicing, marketing and more —<br>for business owners, and the freelancers and agencies who build for them.
+Free website builders, booking apps, invoicing, CRM, email marketing and more —<br>for business owners, and the freelancers and agencies who build for them.
 
 <br>
 
