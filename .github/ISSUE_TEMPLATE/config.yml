@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contributing guide
+    url: https://github.com/bitechnologylimited/free-for-small-business/blob/main/CONTRIBUTING.md
+    about: Read this before suggesting a tool.
+  - name: BI Technology
+    url: https://bitechnology.co.uk
+    about: Questions about sponsorship or working with us.
