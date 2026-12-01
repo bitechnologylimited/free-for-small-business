@@ -4,23 +4,20 @@
 
 **Tools with genuinely free plans for running a small business.**
 
-Websites, bookings, payments, invoicing, marketing and more —<br>
-for business owners, and the freelancers and agencies who build for them.
+Websites, bookings, payments, invoicing, marketing and more —<br>for business owners, and the freelancers and agencies who build for them.
 
 <br>
 
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-12A1D8?style=flat-square)](CONTRIBUTING.md)
-![Last reviewed](https://img.shields.io/badge/last_reviewed-November_2026-1E2A44?style=flat-square)
-[![Link check](https://img.shields.io/github/actions/workflow/status/bitechnologylimited/free-for-small-business/links.yml?style=flat-square&label=links)](https://github.com/bitechnologylimited/free-for-small-business/actions/workflows/links.yml)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-12A1D8?style=flat)](CONTRIBUTING.md) ![Last reviewed](https://img.shields.io/badge/last_reviewed-November_2026-1E2A44?style=flat) [![Link check](https://img.shields.io/github/actions/workflow/status/bitechnologylimited/free-for-small-business/links.yml?style=flat&label=links)](https://github.com/bitechnologylimited/free-for-small-business/actions/workflows/links.yml)
 
 </div>
 
 <br>
 
 > [!NOTE]
-> Every tool here has a **free plan with no time limit** — not a free trial.<br>
-> 💳 &nbsp;Free to use, but takes a fee on each sale or payment.<br>
-> Plans change often — check the provider's pricing page before you commit.
+> - **No trials** — every tool here has a free plan with no time limit.
+> - **💳 Card fees** — free to use, but takes a fee on each sale or payment.
+> - **Check first** — plans change often, so confirm on the provider's pricing page.
 
 <br>
 
@@ -94,7 +91,7 @@ New business, zero budget — one free tool for each job.
 | Website | [Google Sites](https://sites.google.com) or [WordPress.com](https://wordpress.com) |
 | Email on your domain | [Zoho Mail](https://www.zoho.com/mail/) |
 | Bookings | [Cal.com](https://cal.com) or [Setmore](https://www.setmore.com) |
-| Card payments | [Stripe](https://stripe.com) or [Square](https://squareup.com) 💳 |
+| Card payments | [Stripe](https://stripe.com) or [Square](https://squareup.com) &nbsp;\|&nbsp; 💳 |
 | Invoices and accounts | [Zoho Books](https://www.zoho.com/books/) |
 | On Google Maps | [Google Business Profile](https://www.google.com/business/) |
 | Customer list | [HubSpot CRM](https://www.hubspot.com/products/crm) |
@@ -111,7 +108,7 @@ New business, zero budget — one free tool for each job.
 | Job | Tool |
 | :-- | :-- |
 | Bookings | [Setmore](https://www.setmore.com) — up to 4 staff |
-| Payments | [Square](https://squareup.com) 💳 |
+| Payments | [Square](https://squareup.com) &nbsp;\|&nbsp; 💳 |
 | Reviews | [Google Business Profile](https://www.google.com/business/) |
 | Instagram posts | [Canva](https://www.canva.com) + [Meta Business Suite](https://business.facebook.com) |
 | Link in bio | [Linktree](https://linktr.ee) |
@@ -128,7 +125,7 @@ New business, zero budget — one free tool for each job.
 | Website and menu | [Google Sites](https://sites.google.com) |
 | Table QR codes | [QRCode Monkey](https://www.qrcode-monkey.com) |
 | Menus and posters | [Canva](https://www.canva.com) |
-| Card payments | [Square](https://squareup.com) 💳 |
+| Card payments | [Square](https://squareup.com) &nbsp;\|&nbsp; 💳 |
 | Reviews | [Google Business Profile](https://www.google.com/business/) + [Trustpilot](https://business.trustpilot.com) |
 | Staff rotas | [Connecteam](https://connecteam.com) — up to 10 users |
 
@@ -142,7 +139,7 @@ New business, zero budget — one free tool for each job.
 | :-- | :-- |
 | Website | [Google Sites](https://sites.google.com) |
 | Quotes and invoices | [Zoho Invoice](https://www.zoho.com/invoice/) |
-| Take payment on site | [SumUp](https://www.sumup.com) 💳 |
+| Take payment on site | [SumUp](https://www.sumup.com) &nbsp;\|&nbsp; 💳 |
 | Enquiry form | [Tally](https://tally.so) |
 | On Google Maps | [Google Business Profile](https://www.google.com/business/) |
 | Job tracking | [Trello](https://trello.com) |
@@ -170,8 +167,8 @@ New business, zero budget — one free tool for each job.
 
 | Job | Tool |
 | :-- | :-- |
-| Online store | [Square Online](https://squareup.com/us/en/online-store) 💳 |
-| Digital products | [Payhip](https://payhip.com) 💳 |
+| Online store | [Square Online](https://squareup.com/us/en/online-store) &nbsp;\|&nbsp; 💳 |
+| Digital products | [Payhip](https://payhip.com) &nbsp;\|&nbsp; 💳 |
 | Product photos | [Photopea](https://www.photopea.com) |
 | Newsletter | [Sender](https://www.sender.net) |
 | Social scheduling | [Metricool](https://metricool.com) |
@@ -194,7 +191,7 @@ New business, zero budget — one free tool for each job.
 
 </details>
 
-<div align="right"><a href="#contents"><kbd>&nbsp;↑ Back to top&nbsp;</kbd></a></div>
+<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
 
 ---
 
@@ -210,7 +207,7 @@ New business, zero budget — one free tool for each job.
 | [Jimdo](https://www.jimdo.com) | Up to 5 pages · Jimdo address · Jimdo branding |
 | [Weebly](https://www.weebly.com) | Basic site with SSL · Weebly address |
 | [Carrd](https://carrd.co) | One-page sites · carrd.co address |
-| [Square Online](https://squareup.com/us/en/online-store) 💳 | Website and store · pickup, delivery and shipping |
+| [Square Online](https://squareup.com/us/en/online-store) | Website and store · pickup, delivery and shipping &nbsp;\|&nbsp; 💳 |
 
 ### Website hosting
 
@@ -227,7 +224,7 @@ New business, zero budget — one free tool for each job.
 | :-- | :-- |
 | [Cloudflare](https://www.cloudflare.com) | DNS · CDN · SSL · basic DDoS protection |
 | [Zoho Mail](https://www.zoho.com/mail/) | Up to 5 users on one domain · 5 GB each · web and mobile apps only |
-| [Cloudflare Email Routing](https://www.cloudflare.com/developer-platform/products/email-routing/) | Forward you@yourbusiness.com to your existing inbox |
+| [Cloudflare Email Routing](https://www.cloudflare.com/developer-platform/products/email-routing/) | Forward email on your domain to your existing inbox |
 | [ImprovMX](https://improvmx.com) | Forwarding for 1 domain · 25 aliases |
 | [Let's Encrypt](https://letsencrypt.org) | SSL certificates, supported by most hosts |
 
@@ -250,7 +247,7 @@ New business, zero budget — one free tool for each job.
 | [Trustpilot](https://business.trustpilot.com) | 50 review invitations/month · 1 user |
 | [Yelp for Business](https://business.yelp.com) | Manage your page · reply to reviews |
 
-<div align="right"><a href="#contents"><kbd>&nbsp;↑ Back to top&nbsp;</kbd></a></div>
+<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
 
 ---
 
@@ -264,26 +261,26 @@ New business, zero budget — one free tool for each job.
 | [Cal.com](https://cal.com) | 1 person · unlimited booking links and meetings · open source |
 | [Calendly](https://calendly.com) | 1 event type · 1 calendar · booking page |
 | [SimplyBook.me](https://simplybook.me) | Booking website · 50 bookings/month · 1 provider |
-| [Square Appointments](https://squareup.com/us/en/appointments) 💳 | Solo professionals · booking site · reminders · payments |
+| [Square Appointments](https://squareup.com/us/en/appointments) | Solo professionals · booking site · reminders · payments &nbsp;\|&nbsp; 💳 |
 | [Google Calendar](https://workspace.google.com/resources/appointment-scheduling/) | 1 booking page with a personal Google account |
 
 ### Payments
 
 | Tool | Free plan |
 | :-- | :-- |
-| [Stripe](https://stripe.com) 💳 | Payment links · checkout · invoices · no monthly fee |
-| [Square](https://squareup.com) 💳 | Point-of-sale app · no monthly fee · readers sold separately |
-| [SumUp](https://www.sumup.com) 💳 | Invoices · quotes · payment links · no monthly fee |
-| [PayPal Business](https://www.paypal.com/business) 💳 | Invoices · checkout buttons |
+| [Stripe](https://stripe.com) | Payment links · checkout · invoices · no monthly fee &nbsp;\|&nbsp; 💳 |
+| [Square](https://squareup.com) | Point-of-sale app · no monthly fee · readers sold separately &nbsp;\|&nbsp; 💳 |
+| [SumUp](https://www.sumup.com) | Invoices · quotes · payment links · no monthly fee &nbsp;\|&nbsp; 💳 |
+| [PayPal Business](https://www.paypal.com/business) | Invoices · checkout buttons &nbsp;\|&nbsp; 💳 |
 
 ### Online shops
 
 | Tool | Free plan |
 | :-- | :-- |
-| [Square Online](https://squareup.com/us/en/online-store) 💳 | Online store · pickup, delivery and shipping |
-| [Payhip](https://payhip.com) 💳 | Unlimited digital products, courses and memberships · 5% per sale |
+| [Square Online](https://squareup.com/us/en/online-store) | Online store · pickup, delivery and shipping &nbsp;\|&nbsp; 💳 |
+| [Payhip](https://payhip.com) | Unlimited digital products, courses and memberships · 5% per sale &nbsp;\|&nbsp; 💳 |
 | [Big Cartel](https://www.bigcartel.com) | Limited plan for makers selling a small range |
-| [Gumroad](https://gumroad.com) 💳 | Digital products · no monthly fee, fee per sale |
+| [Gumroad](https://gumroad.com) | Digital products · no monthly fee &nbsp;\|&nbsp; 💳 |
 | [WooCommerce](https://woocommerce.com) | Open-source WordPress shop · bring your own hosting |
 
 ### Invoicing and accounting
@@ -297,7 +294,7 @@ New business, zero budget — one free tool for each job.
 | [Manager.io](https://www.manager.io) | Full desktop accounting · no time or usage limits |
 | [GnuCash](https://www.gnucash.org) | Open-source desktop accounting |
 
-<div align="right"><a href="#contents"><kbd>&nbsp;↑ Back to top&nbsp;</kbd></a></div>
+<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
 
 ---
 
@@ -377,7 +374,7 @@ New business, zero budget — one free tool for each job.
 | [PageSpeed Insights](https://pagespeed.web.dev) | Speed and Core Web Vitals for any page |
 | [Google Trends](https://trends.google.com) | What people are searching for, by area |
 
-<div align="right"><a href="#contents"><kbd>&nbsp;↑ Back to top&nbsp;</kbd></a></div>
+<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
 
 ---
 
@@ -407,7 +404,7 @@ New business, zero budget — one free tool for each job.
 | [Clipchamp](https://clipchamp.com) | Browser video editor from Microsoft |
 | [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Professional video editor |
 
-<div align="right"><a href="#contents"><kbd>&nbsp;↑ Back to top&nbsp;</kbd></a></div>
+<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
 
 ---
 
@@ -486,7 +483,7 @@ New business, zero budget — one free tool for each job.
 | [Make](https://www.make.com) | 1,000 credits/month |
 | [n8n](https://n8n.io) | Fair-code automation · free to self-host |
 
-<div align="right"><a href="#contents"><kbd>&nbsp;↑ Back to top&nbsp;</kbd></a></div>
+<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
 
 ---
 
@@ -511,7 +508,7 @@ Open-source tools you can host for clients. The software is free — you only pa
 | [Klaro](https://github.com/klaro-org/klaro-js) | Cookie consent services |
 | [Odoo Community](https://www.odoo.com) | All-in-one business suites |
 
-<div align="right"><a href="#contents"><kbd>&nbsp;↑ Back to top&nbsp;</kbd></a></div>
+<div align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20top-1E2A44?style=flat" alt="Back to top"></a></div>
 
 ---
 
