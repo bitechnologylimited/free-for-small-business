@@ -322,6 +322,7 @@ New business, zero budget — one free tool for each job.
 | [Mailchimp](https://mailchimp.com) | 250 contacts |
 | [Buttondown](https://buttondown.com) | First 100 subscribers |
 | [Substack](https://substack.com) | Unlimited free newsletters · fee only on paid subscriptions |
+| [FairValid](https://fairvalid.com) | Email verification and contact discovery · 300 shared credits/month · account required |
 
 ### Social media
 
