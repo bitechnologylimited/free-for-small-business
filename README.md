@@ -471,6 +471,7 @@ New business, zero budget — one free tool for each job.
 | :-- | :-- |
 | [ChatGPT](https://chatgpt.com) | Writing, research and planning |
 | [Claude](https://claude.ai) | Writing, analysis and documents |
+| [ReMynd](https://remyndai.com) | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support |
 | [Gemini](https://gemini.google.com) | Assistant from Google |
 | [Microsoft Copilot](https://copilot.microsoft.com) | Assistant from Microsoft |
 | [Perplexity](https://www.perplexity.ai) | Search with cited answers |
