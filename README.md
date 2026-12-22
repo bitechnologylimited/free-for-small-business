@@ -292,7 +292,7 @@ New business, zero budget — one free tool for each job.
 | [Invoice Ninja](https://invoiceninja.com) | Unlimited invoices · up to 5 clients · open source |
 | [Wave](https://www.waveapps.com) | Unlimited invoices and bookkeeping · US and Canada |
 | [Manager.io](https://www.manager.io) | Full desktop accounting · no time or usage limits |
-| [GnuCash](https://www.gnucash.org) | Open-source desktop accounting |
+| [Proof of Rent](https://proofofrent.com) | Free rent receipt generator · no sign-up · PDF export |
 
 <div align="right"><a href="#contents"><img src=".github/assets/badges/back-to-top.svg" alt="Back to top"></a></div>
 
