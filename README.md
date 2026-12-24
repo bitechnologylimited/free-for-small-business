@@ -361,6 +361,7 @@ New business, zero budget — one free tool for each job.
 | [QRCode Monkey](https://www.qrcode-monkey.com) | Static QR codes · never expire · unlimited scans |
 | [Bitly](https://bitly.com) | 5 short links + 2 QR codes/month |
 | [Linktree](https://linktr.ee) | Link-in-bio page · unlimited links |
+| [bilt.ly](https://bilt.ly) | 10 short links/month · QR code for each link · free links last 30 days · ad page before redirect · link-in-bio page with 5 buttons |
 
 ### Analytics and SEO
 
