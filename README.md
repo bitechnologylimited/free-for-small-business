@@ -263,6 +263,7 @@ New business, zero budget — one free tool for each job.
 | [SimplyBook.me](https://simplybook.me) | Booking website · 50 bookings/month · 1 provider |
 | [Square Appointments](https://squareup.com/us/en/appointments) | Solo professionals · booking site · reminders · payments &nbsp;\|&nbsp; 💳 |
 | [Google Calendar](https://workspace.google.com/resources/appointment-scheduling/) | 1 booking page with a personal Google account |
+| [BeautyBooks](https://beautybooks.net/en/for-salons/) | Beauty salons and barbers · no monthly fee · online booking page · staff calendar, client list, checkout &nbsp;\|&nbsp; 💳 |
 
 ### Payments
 
