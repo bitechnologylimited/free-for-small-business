@@ -283,6 +283,7 @@ New business, zero budget — one free tool for each job.
 | [Big Cartel](https://www.bigcartel.com) | Limited plan for makers selling a small range |
 | [Gumroad](https://gumroad.com) | Digital products · no monthly fee &nbsp;\|&nbsp; 💳 |
 | [WooCommerce](https://woocommerce.com) | Open-source WordPress shop · bring your own hosting |
+| [Order Check](https://lz020316.github.io/order-check/) | Compare orders and shipments by order number and SKU · CSV export · 25,000 rows, 150 columns and 5 MB per file |
 
 ### Invoicing and accounting
 
