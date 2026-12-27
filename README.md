@@ -332,6 +332,7 @@ New business, zero budget — one free tool for each job.
 | [Metricool](https://metricool.com) | 1 brand · 20 scheduled posts/month · analytics |
 | [Buffer](https://buffer.com) | 3 channels · 10 scheduled posts each |
 | [WhatsApp Business](https://business.whatsapp.com) | Business profile · catalogue · quick replies |
+| [Sofia](https://www.sofia-post.com/en) | WhatsApp assistant · 4 posts per network/month |
 
 ### Live chat and support
 
