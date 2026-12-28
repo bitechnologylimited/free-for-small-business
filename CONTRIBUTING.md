@@ -8,8 +8,9 @@ A tool can be added if it:
 
 1. **Has a free plan a real business can use**, with no time limit. Free trials don't count.
 2. **Is useful for running a small business** — not developer-only infrastructure (see [free-for-dev](https://github.com/ripienaar/free-for-dev) for that).
-3. **Is established and working** — a live product with a public pricing page.
+3. **Is established, with its own home** — a live product on its own domain. Brand-new tools, and tools hosted only on a subdomain such as `*.vercel.app`, `*.github.io`, `*.netlify.app` or `*.replit.app`, are not accepted until they are established on their own domain.
 4. **Does not require a credit card for the free plan** (or say so in the description if it does).
+5. **Is broadly useful to small businesses** — not a single-purpose utility for one narrow task or one platform.
 
 Tools that are free to use but take a fee per sale or payment are welcome — mark them with 💳.
 
@@ -36,6 +37,9 @@ If a free plan has been removed or changed, open an issue using the **Free plan 
 ## Not accepted
 
 - Paid tools with only a free trial
+- Single-purpose calculators or converters (for example marketplace fee calculators)
+- Tools for one narrow platform or audience, rather than small businesses in general
+- Brand-new tools with no established home, or tools on a shared subdomain (`*.vercel.app`, `*.github.io`, etc.)
 - Affiliate or referral links
 - Paid or sponsored placements — sponsoring the list never buys a listing
 - Tools you have a financial interest in, unless you say so in the pull request
