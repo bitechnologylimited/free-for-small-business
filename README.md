@@ -294,6 +294,7 @@ New business, zero budget — one free tool for each job.
 | [Wave](https://www.waveapps.com) | Unlimited invoices and bookkeeping · US and Canada |
 | [Manager.io](https://www.manager.io) | Full desktop accounting · no time or usage limits |
 | [Proof of Rent](https://proofofrent.com) | Free rent receipt generator · no sign-up · PDF export |
+| [Intaj Invoice](https://intaj.shop/tools/invoice-generator/) | Invoices and quotes · PDF download · no sign-up · any currency · data stays in your browser |
 
 <div align="right"><a href="#contents"><img src=".github/assets/badges/back-to-top.svg" alt="Back to top"></a></div>
 
