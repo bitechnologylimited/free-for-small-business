@@ -310,6 +310,7 @@ New business, zero budget — one free tool for each job.
 | [Bigin](https://www.bigin.com) | 1 user · 500 records · 1 pipeline · booking page |
 | [Bitrix24](https://www.bitrix24.com) | 1–2 users · CRM · tasks · calendars · chat |
 | [Twenty](https://twenty.com) | Open-source CRM · self-host |
+| [Leadsets](https://www.leadsets.ai/) | B2B prospect search and enrichment via API and MCP · 1,000 free enrichments plus 100 free search records, no card · one-time free allowance |
 
 ### Email marketing
 
